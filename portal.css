@@ -1,0 +1,215 @@
+
+/* GENERAL PAGE STYLING */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F4F5F9;
+    color: #252538;
+}
+
+/* SIDEBAR */
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 200px;
+    height: 100vh;
+    background-color: #1A1A2E;
+    color: white;
+    padding: 25px 15px;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: #F2C14E;
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.student-info {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.student-info h3 {
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+.student-info p {
+    font-size: 12px;
+    color: #C5C5D5;
+}
+
+.sidebar nav a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 13px 10px;
+    margin-bottom: 8px;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.sidebar nav a:hover {
+    background-color: #353553;
+    color: #F2C14E;
+}
+
+/* MAIN CONTENT */
+.main-content {
+    margin-left: 200px;
+    padding: 30px;
+}
+
+.page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.page-header h1 {
+    font-size: 27px;
+    margin-bottom: 8px;
+}
+
+.page-header p {
+    color: #666;
+    font-size: 14px;
+}
+
+/* SUMMARY CARDS */
+.metrics {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-bottom: 35px;
+}
+
+.metric-card {
+    flex: 1;
+    min-width: 180px;
+    background-color: white;
+    border: 1px solid #DDDDE5;
+    border-radius: 10px;
+    padding: 25px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+}
+
+.metric-card h3 {
+    font-size: 15px;
+    color: #666;
+    margin-bottom: 15px;
+}
+
+.metric-card h2 {
+    font-size: 25px;
+    color: #1A1A2E;
+}
+
+/* GENERAL SECTIONS */
+.section {
+    background-color: white;
+    padding: 22px;
+    border: 1px solid #DDDDE5;
+    border-radius: 10px;
+    margin-bottom: 25px;
+}
+
+.section h2 {
+    margin-bottom: 20px;
+    font-size: 20px;
+}
+
+/* TABLE STYLING */
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+th, td {
+    padding: 13px;
+    border: 1px solid #DDDDE5;
+    text-align: left;
+    font-size: 14px;
+}
+
+th {
+    background-color: #1A1A2E;
+    color: white;
+}
+
+/* STATUS BADGES */
+.status-badge {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+/* TIMETABLE */
+.timetable td {
+    text-align: center;
+    height: 55px;
+}
+
+.timetable th {
+    text-align: center;
+}
+
+.time-column {
+    font-weight: bold;
+    background-color: #F0F0F5;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    color: #777;
+    padding: 20px;
+    font-size: 13px;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 700px) {
+    .sidebar {
+        position: relative;
+        width: 100%;
+        height: auto;
+    }
+
+    .sidebar nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .sidebar nav a {
+        margin: 3px;
+    }
+
+    .main-content {
+        margin-left: 0;
+        padding: 18px;
+    }
+
+    .page-header {
+        align-items: flex-start;
+    }
+}
